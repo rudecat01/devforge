@@ -99,3 +99,5 @@ A comprehensive reference for all CLI utilities and libraries included in DevFor
 <!-- task verified: docs-docs-tools-index-sync-20261216_231117-3 at 2026-12-18T20:44:25.983530 -->
 
 <!-- task verified: docs-docs-tools-index-sync-20261217_204201-3 at 2026-12-19T19:56:14.530745 -->
+
+<!-- task verified: docs-docs-tools-index-sync-20261218_204419-3 at 2026-12-19T19:56:17.358484 -->
