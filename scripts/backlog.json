@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-30T23:36:01.804404",
+  "last_run": "2026-12-31T22:03:21.640782",
   "tasks": [
     {
       "id": "docs-tools-index-sync",
@@ -1281,11 +1281,12 @@
     {
       "id": "docs-docs-code-stats-sync-20261230_233554-1",
       "type": "docs",
-      "status": "pending",
+      "status": "completed",
       "title": "Refresh repository code metrics and SLOC breakdown table",
       "target_file": "docs/tools-index.md",
       "handler": "docs-code-stats-sync",
-      "description": "Calculates SLOC, comments, and blank lines across languages and updates catalog metrics."
+      "description": "Calculates SLOC, comments, and blank lines across languages and updates catalog metrics.",
+      "completed_at": "2026-12-31T22:03:21.633547"
     },
     {
       "id": "style-style-whitespace-audit-20261230_233554-2",
@@ -1298,6 +1299,42 @@
     },
     {
       "id": "docs-docs-tools-index-sync-20261230_233554-3",
+      "type": "docs",
+      "status": "pending",
+      "title": "Update tool index sync timestamp and CLI usage guide",
+      "target_file": "docs/tools-index.md",
+      "handler": "docs-tools-index-sync",
+      "description": "Synchronizes tools index catalog with latest parameter definitions."
+    },
+    {
+      "id": "perf-perf-benchmark-checkpoint-20261231_220318-0",
+      "type": "perf",
+      "status": "pending",
+      "title": "Record performance benchmark checkpoint for standard library operations",
+      "target_file": "docs/benchmarks-history.md",
+      "handler": "perf-benchmark-checkpoint",
+      "description": "Executes benchmark suite and logs nanosecond latency trends to history doc."
+    },
+    {
+      "id": "docs-docs-code-stats-sync-20261231_220318-1",
+      "type": "docs",
+      "status": "pending",
+      "title": "Refresh repository code metrics and SLOC breakdown table",
+      "target_file": "docs/tools-index.md",
+      "handler": "docs-code-stats-sync",
+      "description": "Calculates SLOC, comments, and blank lines across languages and updates catalog metrics."
+    },
+    {
+      "id": "style-style-whitespace-audit-20261231_220318-2",
+      "type": "style",
+      "status": "pending",
+      "title": "Audit source files and clean trailing whitespace",
+      "target_file": "docs/automation-log.md",
+      "handler": "style-whitespace-audit",
+      "description": "Performs whitespace hygiene and standard newline verification on source trees."
+    },
+    {
+      "id": "docs-docs-tools-index-sync-20261231_220318-3",
       "type": "docs",
       "status": "pending",
       "title": "Update tool index sync timestamp and CLI usage guide",
